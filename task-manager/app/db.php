@@ -1,4 +1,10 @@
 <?php
+/*$host = getenv('DB_HOST');
+$dbname = getenv('DB_NAME');
+$user = getenv('DB_USER');
+$pass = getenv('DB_PASSWORD');
+?>
+<?php*/
 declare(strict_types=1);
 
 $dbFile = __DIR__ . '/tasks.sqlite';
